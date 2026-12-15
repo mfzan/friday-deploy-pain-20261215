@@ -7,10 +7,16 @@ the incident channel as the venue and panic as catering.
 
 import os
 
-TEXT = (
-    "Deploying on Friday is just scheduling your weekend with the "
-    "incident channel — catering by panic."
-)
+SETUP = "Deploying on Friday is just scheduling your weekend with the "
+TWIST = "incident channel — catering by panic."
+
+
+def build_entry() -> str:
+    """Assemble the one-liner: weekend booked, panic catering."""
+    return SETUP + TWIST
+
+
+TEXT = build_entry()
 
 OUTPUT_DIR = "/output"
 OUTPUT_PATH = os.path.join(OUTPUT_DIR, "entry.txt")
